@@ -1,6 +1,6 @@
 DICE DICE BATTLES: FACT SHEET
 
-Updated November 17, 2026
+Updated December 8, 2026
 
 FACTS
 
@@ -19,27 +19,32 @@ LINKS
 
 Steam:          https://store.steampowered.com/app/5427200/Dice_Dice_Battles
 Website:        https://oddpixellabs.com
-Forum:          https://forum.oddpixellabs.com
+Community:      https://steamcommunity.com/app/5427200/discussions/
 Press contact:  oddpixellabs@gmail.com
 
 SHORT DESCRIPTION
 
-Buy dice, line them up, and watch them play. Move one die and the whole line changes. A roguelike dice battler about finding absurd combos, then testing them against a cursed dungeon or other players in async PvP.
+A laid-back, satisfying roguelike autobattler where you rig magic dice, stack game-breaking synergies, and trigger absurd chain combos to take on a cursed dungeon or other players in async PvP.
 
 ABOUT THE GAME
 
-Dice Dice Battles is a roguelike about lining up dice into ridiculous combos. The goddess Fortuna swallowed all the world’s luck, then shattered. Pick your champion, plan your lineup at your own pace, and descend into her cursed dungeon to bring luck back to the world!
+Dice Dice Battles is a dice-building roguelike autobattler all about positioning, rigged odds, and outrageous chain combos.
 
-Your dice roll from left to right, activating one after another to attack enemies and defend you. Some dice power up their neighbors, some repeat them, and some copy them. Put the right dice side by side and a single roll snowballs into huge numbers.
+Line up your dice and let them roll from left to right, buffing, copying, and retriggering their neighbors in a cascade. Move a single die one slot over and the whole combo transforms. Pick a champion and outsmart enemies that curse, jam, and swallow your dice on the road to the goddess Fortuna.
 
-Between battles, buy new dice, charms, and upgrades. Merge matching dice into stronger versions and group dice families for bonuses. Then get your hands dirty: stamp your dice with new traits, switch their family, or notch and enchant their faces.
+Bend luck to your will between every fight. Buy new dice, merge matching copies into stronger versions, group dice families for extra bonuses, enchant their faces, stamp new traits, and stack charms until a single roll breaks the math.
 
-But the dungeon doesn’t play fair. Its monsters curse your dice, jam them, and swallow them whole. Fight through 3 acts to face Fortuna, the Broken, and return luck to the world. Good luck!
+- Campaign: Collect 15 trophies across three acts before your 5 lives run out. Every shop visit is a chance to pivot or double down on your build.
+- Rivals (Async PvP): Face other players' lineups from the same round, their best builds against yours, and fight for the crown.
+- More ways to play: Try the shared Daily Run, take a winning build into Endless to see how far it goes, tackle 10 Heresy difficulty levels, and spend shards at the Shrine to rebuild Fortuna and unlock new champions, dice, charms, and die finishes.
 
-- Survive the campaign: Every win earns a trophy; every loss costs a life. Collect 15 trophies before your 5 lives run out. Each shop visit is a chance to turn things around.
-- Rebuild the goddess: Every run earns shards that restore Fortuna at the Shrine, unlocking new champions, dice, charms, and cosmetic die finishes along the way.
-- Find your next challenge: Try a shared Daily Run, take a winning build into Endless to see how deep it can go, or unlock tougher runs with 10 Heresy difficulty levels.
-- Duel other players in async PvP: In Rivals, you face other players' lineups from the same round, their best ideas against yours. Beat them and take the crown!
+What's in the game:
+
+- 108 unique dice across 6 families
+- 20 stampable traits and 83 charms to warp every run
+- 34 shop items to customize your build
+- 4 champions, 44 enemies, and 6 bosses across 3 acts
+- 4 game modes and 10 Heresy difficulty levels
 
 THE DEMO
 
